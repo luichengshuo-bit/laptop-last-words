@@ -1,3 +1,11 @@
+"""make.fun bounty entry: "The Funniest One-Line Thing Your Laptop Said Before Dying"
+
+Joke Construction:
+Combines the hardware failure trope (burning circuits/electrical short)
+with the classic human idiom for smelling burnt toast during a stroke/malfunction,
+translated directly into a bewildered, dying laptop's final sensory experience.
+"""
+
 import os
 
 SENTENCE = "I can smell electricity and it smells like toast."
